@@ -1,0 +1,6 @@
+@FacilityLeasing_HostAddress = http://localhost:5199
+
+GET {{FacilityLeasing_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
