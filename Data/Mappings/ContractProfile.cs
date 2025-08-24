@@ -9,7 +9,7 @@ public class ContractProfile : Profile
     public ContractProfile()
     {
         CreateMap<PlacementContract, ContractReadViewModel>()
-            .ForMember(vm => vm.FacilityCode, config => config.MapFrom(c => c.Facility.Code))
-            .ForMember(vm => vm.EquipmentCode, config => config.MapFrom(c => c.Equipment.Code));
+            .ForMember(vm => vm.FacilityName, config => config.MapFrom(c => c.Facility.Name))
+            .ForMember(vm => vm.EquipmentName, config => config.MapFrom(c => c.Equipment.Name));
     }
 }

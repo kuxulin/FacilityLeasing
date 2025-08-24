@@ -3,8 +3,8 @@
 public class ContractReadViewModel
 {
     public int Id { get; set; }
-    public Guid FacilityCode { get; set; }
-    public Guid EquipmentCode { get; set; }
+    public string FacilityName { get; set; } = null!;
+    public string EquipmentName { get; set; } = null!;
     public int EquipmentsCount { get; set; }
 }
 
